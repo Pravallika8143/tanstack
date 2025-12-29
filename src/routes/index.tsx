@@ -1,5 +1,5 @@
-import { createFileRoute } from '@tanstack/react-router'
-import Counter from '@/components/counter'
+import { createFileRoute} from '@tanstack/react-router'
+// import Counter from '@/routes/counter/counter'
 
 export const Route = createFileRoute('/')({ component: App })
 
@@ -9,8 +9,8 @@ function App() {
     <div className='font-bold text-3xl'>
       <h1>Edupoly</h1>
     </div>
-    <div className="m-3 p-3">
-      <Counter></Counter>
+    <div className="m-3 p-3 d-flex ">
+
     </div>
     </div>
   )
