@@ -9,9 +9,6 @@ function App() {
     <div className='font-bold text-3xl'>
       <h1>Edupoly</h1>
     </div>
-    <div className="m-3 p-3 d-flex ">
-
-    </div>
     </div>
   )
 }
